@@ -115,7 +115,7 @@
         '@custom-variant win (&:is(html[wf-win-preview] *));',
         '@custom-variant lin (&:is(html[wf-lin-preview] *));',
         '@custom-variant mac (&:is(html[wf-mac-preview] *));',
-        '@custom-variant android (&:is(html[wf-android-preview] *));',
+        '@custom-variant and (&:is(html[wf-android-preview] *));',
         '',
       ].join('\n');
       document.head.append(platformVariants);
